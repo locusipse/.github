@@ -2,9 +2,8 @@
 
 The public profile of the [locusipse](https://github.com/locusipse)
 organization. GitHub shows `profile/README.md` on the organization's page to
-everyone. Files placed here can also become defaults for every repository
-that lacks its own (issue and PR templates, `CONTRIBUTING.md`); none are used
-yet.
+everyone. The [pull request template](.github/pull_request_template.md) is the organization
+default for repositories without their own PR template.
 
 ## Context routing table
 
