@@ -10,8 +10,6 @@ default for repositories without their own PR template.
 | If the work is about… | Read first |
 |---|---|
 | What the public sees on the organization page | [profile/README.md](profile/README.md) |
-| The map of repositories, for members | [.github-private](https://github.com/locusipse/.github-private) `profile/README.md` |
-| Which repositories exist and what each one does | the [workspace](https://github.com/locusipse/workspace) `AGENTS.md` |
 | Git, writing and agent-guide rules | [project-standards/general](https://github.com/locusipse/project-standards/tree/main/general) |
 
 ## Rules
