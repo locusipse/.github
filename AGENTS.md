@@ -2,14 +2,17 @@
 
 The public profile of the [locusipse](https://github.com/locusipse)
 organization. GitHub shows `profile/README.md` on the organization's page to
-everyone. The [pull request template](.github/pull_request_template.md) is the organization
-default for repositories without their own PR template.
+everyone. The [pull request template](.github/pull_request_template.md), the
+[code of conduct](CODE_OF_CONDUCT.md) and the [security policy](SECURITY.md)
+are the organization defaults for repositories without their own
+([repository files](https://github.com/locusipse/project-standards/blob/main/general/documentation.md#community-files)).
 
 ## Context routing table
 
 | If the work is about… | Read first |
 |---|---|
 | What the public sees on the organization page | [profile/README.md](profile/README.md) |
+| The organization's code of conduct and security policy, the defaults for every repository | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [SECURITY.md](SECURITY.md) |
 | Git, writing and agent-guide rules | [project-standards/general](https://github.com/locusipse/project-standards/tree/main/general) |
 
 ## Rules

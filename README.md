@@ -1,6 +1,11 @@
 # .github
 
-Public profile of the [locusipse](https://github.com/locusipse) organization
-(`profile/README.md`).
+The public profile of the [locusipse](https://github.com/locusipse)
+organization (`profile/README.md`) and the defaults GitHub applies to every
+repository in it that has no file of its own: the
+[code of conduct](CODE_OF_CONDUCT.md), the [security policy](SECURITY.md)
+and the [pull request template](.github/pull_request_template.md).
 
-The [pull request template](.github/pull_request_template.md) supplies the organization default for repositories without a local template.
+## License
+
+MIT; see [LICENSE](LICENSE).
