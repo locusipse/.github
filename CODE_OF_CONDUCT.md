@@ -9,7 +9,7 @@ Participants engage respectfully and in good faith.
 
 ## Enforcement
 
-Report conduct concerns privately to the maintainers at **<contact>**.
+Report conduct concerns privately to the maintainers at **manuel.rdrs@gmail.com**.
 Reports are reviewed and handled discreetly.
 
 This file is the organization's default: GitHub shows it in every locusipse
